@@ -1,0 +1,4 @@
+name: FlipsCommands
+version: '${project.version}'
+main: ch.eneas.flips.commands.FlipsCommandsPlugin
+api-version: '1.21.10'
